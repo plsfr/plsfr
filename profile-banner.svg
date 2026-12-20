@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title">
+  <title id="title">plsfr</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#333"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#181818"/><stop offset="1" stop-color="#181818" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="388" rx="30" fill="#181818" stroke="#444" stroke-width="2"/>
+  <rect x="603" y="24" width="570" height="342" rx="17" fill="url(#grid)"/>
+  <rect x="603" y="24" width="280" height="342" fill="url(#fade)"/>
+  <path d="M774 281V128h153v153z" fill="#222" stroke="#737373" stroke-width="2"/>
+  <rect x="834" y="95" width="153" height="153" rx="16" fill="#2c2c2c" stroke="#9e9e9e" stroke-width="2"/>
+  <rect x="894" y="62" width="153" height="153" rx="16" fill="#e9e9e9"/>
+  <path d="M924 111h92m-92 26h70m-70 26h44" fill="none" stroke="#282828" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="774" cy="281" r="5" fill="#aaa"/>
+  <path d="M72 92h46" stroke="#e9e9e9" stroke-width="4" stroke-linecap="round"/>
+  <text x="66" y="232" fill="#fafafa" font-family="system-ui,Segoe UI,sans-serif" font-size="142" font-weight="750">plsfr</text>
+  <text x="73" y="294" fill="#bcbcbc" font-family="system-ui,Segoe UI,sans-serif" font-size="28">Apps, plugins, and scripts</text>
+</svg>
