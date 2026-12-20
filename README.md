@@ -1,4 +1,4 @@
-![plsfr · monochrome mountains in ink and mist](./banner.svg)
+![plsfr · monochrome mountains in ink and mist](https://raw.githubusercontent.com/plsfr/plsfr/92d6d69d610058647a1c2996361b6e07ef5bb9e6/banner.svg)
 
 I build minimalist apps, maintain forks, and write scripts for system optimization and automation. I focus on responsive interfaces, low resource usage, and features I actually use.
 
