@@ -1,14 +1,27 @@
-![plsfr · monochrome mountains in ink and mist](https://raw.githubusercontent.com/plsfr/plsfr/92d6d69d610058647a1c2996361b6e07ef5bb9e6/banner.svg)
+![plsfr — Apps, plugins, and scripts](https://raw.githubusercontent.com/plsfr/plsfr/94878f913c6ecead1a75edaf7963c3344d889e6c/profile-banner.svg)
 
-I build minimalist apps, maintain forks, and write scripts for system optimization and automation. I focus on responsive interfaces, low resource usage, and features I actually use.
+## About
 
-I use AI to help write and refine code. My original projects are open source under MIT. Forks follow their own licenses.
+I build minimalist apps, maintain forks, and write scripts for system optimization and automation. I care about responsive interfaces, low resource usage, and making everyday tools easier to use.
 
-## 作品 · Projects
+## Featured projects
 
-**[Nerinth](https://github.com/plsfr/nerinth)**  
-A monochrome Minecraft Java Edition launcher forked from Modrinth App.
+### Nerinth
 
-## 連絡 · Contact
+A monochrome Minecraft Java Edition launcher forked from Modrinth App. It brings instance management, mod discovery, and skin editing into a streamlined desktop interface.
 
-[Telegram · @pllsfr](https://t.me/pllsfr)
+[Source code](https://github.com/plsfr/nerinth) · [Windows installer](https://github.com/plsfr/nerinth/releases/latest)
+
+### CleanNavPlugin
+
+A lightweight plugin for exteraGram and AyuGram. It simplifies navigation and prevents accidental theme switching.
+
+[Source code](https://github.com/plsfr/cleannavplugin)
+
+## Contact
+
+[Telegram @pllsfr](https://t.me/pllsfr)
+
+---
+
+I use AI tools to assist with development. My original projects are MIT-licensed unless otherwise noted. Forks follow their upstream licenses.
