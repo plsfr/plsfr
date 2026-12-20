@@ -1,22 +1,14 @@
-<div align="center">
-  <img src="./banner.svg" width="100%" alt="plsfr" />
-</div>
+![plsfr · monochrome mountains in ink and mist](./banner.svg)
 
-I make minimalist apps, fork existing ones, and write scripts for system optimization and automation. I like removing bloat, improving performance, and keeping only the features I actually need.
+I build minimalist apps, maintain forks, and write scripts for system optimization and automation. I focus on responsive interfaces, low resource usage, and features I actually use.
 
-I use AI to help write and improve code. My own projects are open source under the MIT license.
+I use AI to help write and refine code. My original projects are open source under MIT. Forks follow their own licenses.
 
-### What I care about
+## 作品 · Projects
 
-- Clean, minimal interfaces
-- Low resource usage
-- Fast and responsive apps
-- No unnecessary features
+**[Nerinth](https://github.com/plsfr/nerinth)**  
+A monochrome Minecraft Java Edition launcher forked from Modrinth App.
 
-### Projects
+## 連絡 · Contact
 
-[whiterinth](https://github.com/plsfr/whiterinth)
-
-### Contact
-
-<a href="https://t.me/pllsfr"><img src="https://img.shields.io/badge/Telegram-%40pllsfr-242424?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Contact on Telegram" /></a>
+[Telegram · @pllsfr](https://t.me/pllsfr)
